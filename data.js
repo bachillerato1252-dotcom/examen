@@ -1,5 +1,1526 @@
 window.MISION_DATA = [
   {
+    "id": "8-1",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Por qué es importante el oficio de profesor y qué les deseas a los profesores?",
+    "vocab": [
+      {
+        "es": "el oficio",
+        "ru": "профессия"
+      },
+      {
+        "es": "la enseñanza",
+        "ru": "преподавание"
+      },
+      {
+        "es": "transmitir conocimientos",
+        "ru": "передавать знания"
+      },
+      {
+        "es": "la paciencia",
+        "ru": "терпение"
+      },
+      {
+        "es": "el respeto",
+        "ru": "уважение"
+      }
+    ],
+    "plan": [
+      "Explica la función del profesor en la sociedad.",
+      "Menciona la enseñanza y la transmisión de conocimientos.",
+      "Da un ejemplo de la influencia positiva de un profesor.",
+      "Expresa tus deseos: que tengan paciencia, salud y respeto."
+    ],
+    "source": "Unidad 1, pp. 9–10, 13–14",
+    "idea": "El trabajo del profesor es importante porque ayuda a los alumnos a aprender y a crecer. Para mí, además de transmitir conocimientos, un buen profesor enseña a pensar y a respetar a los demás."
+  },
+  {
+    "id": "8-2",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Qué tipos de profesores existen?",
+    "vocab": [
+      {
+        "es": "maternal",
+        "ru": "материнский"
+      },
+      {
+        "es": "comunicativo",
+        "ru": "общительный"
+      },
+      {
+        "es": "racional",
+        "ru": "рациональный"
+      },
+      {
+        "es": "el colega",
+        "ru": "приятель"
+      },
+      {
+        "es": "el defensor de la cultura",
+        "ru": "защитник культуры"
+      }
+    ],
+    "plan": [
+      "Presenta diferentes estilos de enseñanza.",
+      "Describe los tipos maternal y comunicativo.",
+      "Explica qué aporta un profesor racional, un colega o un defensor de la cultura.",
+      "Di qué estilo te ayuda más a aprender y por qué."
+    ],
+    "source": "Unidad 1, pp. 9–10",
+    "idea": "Hay profesores muy comunicativos, otros más racionales y otros que ofrecen un apoyo cercano. Un mismo profesor puede combinar varios tipos según la situación."
+  },
+  {
+    "id": "8-3",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Qué tipos de alumnos hay?",
+    "vocab": [
+      {
+        "es": "aplicado",
+        "ru": "прилежный"
+      },
+      {
+        "es": "aprovechado",
+        "ru": "успевающий"
+      },
+      {
+        "es": "despierto",
+        "ru": "смышлёный"
+      },
+      {
+        "es": "ignorante",
+        "ru": "невежественный"
+      },
+      {
+        "es": "copiar con chuletas",
+        "ru": "списывать со шпаргалок"
+      }
+    ],
+    "plan": [
+      "Describe al alumno aplicado y al aprovechado.",
+      "Explica qué significa ser despierto y curiosidad por aprender.",
+      "Contrasta estudiar de verdad con copiar con chuletas.",
+      "Concluye con las cualidades que te gustaría desarrollar."
+    ],
+    "source": "Unidad 1 · repaso de clase",
+    "idea": "En una clase hay alumnos con diferentes intereses y maneras de aprender. Es mejor valorar sus esfuerzos y ayudarlos a mejorar que ponerles etiquetas."
+  },
+  {
+    "id": "8-4",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Qué cualidades debe tener un buen profesor?",
+    "vocab": [
+      {
+        "es": "la comprensión",
+        "ru": "понимание"
+      },
+      {
+        "es": "la cordialidad",
+        "ru": "сердечность"
+      },
+      {
+        "es": "la delicadeza",
+        "ru": "деликатность"
+      },
+      {
+        "es": "la objetividad",
+        "ru": "объективность"
+      },
+      {
+        "es": "la tolerancia",
+        "ru": "терпимость"
+      }
+    ],
+    "plan": [
+      "Presenta las cualidades humanas de un buen docente.",
+      "Explica la importancia de la cordialidad y la tolerancia.",
+      "Da un ejemplo de una evaluación objetiva o de una explicación paciente.",
+      "Describe el profesor ideal para ti."
+    ],
+    "source": "Unidad 1, pp. 9–10, 13–14",
+    "idea": "Un buen profesor debe saber explicar y escuchar. La comprensión y la objetividad permiten resolver dificultades sin que los alumnos pierdan la confianza."
+  },
+  {
+    "id": "8-5",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Cuáles son las ventajas y desventajas del oficio de profesor?",
+    "vocab": [
+      {
+        "es": "las vacaciones",
+        "ru": "отпуск, каникулы"
+      },
+      {
+        "es": "el ambiente juvenil",
+        "ru": "молодёжная среда"
+      },
+      {
+        "es": "el estrés",
+        "ru": "стресс"
+      },
+      {
+        "es": "el cansancio",
+        "ru": "усталость"
+      },
+      {
+        "es": "la enfermedad de la garganta",
+        "ru": "болезнь горла"
+      }
+    ],
+    "plan": [
+      "Explica dos aspectos agradables del oficio.",
+      "Contrasta las ventajas con el cansancio y las responsabilidades.",
+      "Menciona las dificultades de la voz o el estrés sin generalizar.",
+      "Concluye si te parece una profesión valiosa."
+    ],
+    "source": "Unidad 1, pp. 13–14",
+    "idea": "Enseñar puede resultar muy satisfactorio porque permite trabajar con jóvenes y ver sus avances. Sin embargo, preparar clases, corregir tareas y hablar mucho tiempo pueden producir cansancio y estrés."
+  },
+  {
+    "id": "8-6",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Por qué estás orgulloso/a de ser estudiante del colegio Cervantes? ¿Cuál es su historia?",
+    "vocab": [
+      {
+        "es": "estar orgulloso de",
+        "ru": "гордиться"
+      },
+      {
+        "es": "fundar",
+        "ru": "основывать"
+      },
+      {
+        "es": "la tradición",
+        "ru": "традиция"
+      },
+      {
+        "es": "el logro",
+        "ru": "достижение"
+      },
+      {
+        "es": "los antiguos alumnos",
+        "ru": "выпускники"
+      }
+    ],
+    "plan": [
+      "Explica qué significa estudiar en el colegio Cervantes.",
+      "Recuerda la fecha de fundación y algún hecho de su historia, si los conoces.",
+      "Describe una tradición o un logro concreto de tu centro.",
+      "Explica por qué te sientes orgulloso o qué valoras del colegio."
+    ],
+    "source": "Historia del colegio · materiales de clase",
+    "idea": "Puedes destacar los logros de tu colegio, la enseñanza del español y las tradiciones que conoces. Para hablar de su historia, utiliza solo los datos y fechas que habéis estudiado en clase."
+  },
+  {
+    "id": "8-7",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Cómo es la vuelta al cole?",
+    "vocab": [
+      {
+        "es": "el material escolar",
+        "ru": "школьные принадлежности"
+      },
+      {
+        "es": "la mochila",
+        "ru": "рюкзак"
+      },
+      {
+        "es": "el estuche",
+        "ru": "пенал"
+      },
+      {
+        "es": "el chándal",
+        "ru": "спортивный костюм"
+      },
+      {
+        "es": "la campaña",
+        "ru": "кампания, распродажа к сезону"
+      }
+    ],
+    "plan": [
+      "Describe los preparativos del inicio del curso.",
+      "Nombra materiales y ropa necesarios.",
+      "Habla de las campañas de vuelta al cole y de tu experiencia.",
+      "Explica cómo te organizas para comenzar bien el año."
+    ],
+    "source": "Unidad 1, p. 4",
+    "idea": "La vuelta al cole es una época de preparativos: se revisan los materiales escolares, se organiza la mochila y se vuelve a ver a los compañeros. También puede ser un momento de ilusión y de nervios."
+  },
+  {
+    "id": "8-8",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Por qué es duro el oficio de profesor?",
+    "vocab": [
+      {
+        "es": "estresado",
+        "ru": "в состоянии стресса"
+      },
+      {
+        "es": "permanecer de pie",
+        "ru": "оставаться на ногах"
+      },
+      {
+        "es": "hablar horas seguidas",
+        "ru": "говорить часами подряд"
+      },
+      {
+        "es": "la inseguridad",
+        "ru": "неуверенность"
+      },
+      {
+        "es": "el pesimismo",
+        "ru": "пессимизм"
+      }
+    ],
+    "plan": [
+      "Describe la jornada de un profesor.",
+      "Explica las exigencias físicas de permanecer de pie y hablar.",
+      "Habla del estrés y la responsabilidad emocional.",
+      "Propón cómo los alumnos pueden facilitar un buen ambiente de trabajo."
+    ],
+    "source": "Unidad 1, pp. 9–10, 13–14",
+    "idea": "El profesor necesita mantener la atención de muchos alumnos y tomar decisiones continuamente. Además de dar clases, dedica tiempo a prepararlas y atender las dificultades del alumnado."
+  },
+  {
+    "id": "8-9",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Qué tipos de colegios hay en España?",
+    "vocab": [
+      {
+        "es": "el colegio público",
+        "ru": "государственная школа"
+      },
+      {
+        "es": "privado",
+        "ru": "частный"
+      },
+      {
+        "es": "concertado",
+        "ru": "частный с госфинансированием"
+      },
+      {
+        "es": "gratuito",
+        "ru": "бесплатный"
+      },
+      {
+        "es": "la cuota",
+        "ru": "взнос, плата"
+      }
+    ],
+    "plan": [
+      "Nombra los tres tipos de centros.",
+      "Explica la diferencia entre financiación pública y privada.",
+      "Compara los gastos y los servicios sin confundir enseñanza con actividades opcionales.",
+      "Indica qué criterios consideras importantes para elegir colegio."
+    ],
+    "source": "Unidad 1, pp. 27–28",
+    "idea": "En España existen centros públicos, privados y concertados. La diferencia principal está en su titularidad y financiación; en la enseñanza obligatoria de los centros públicos y concertados no se cobra matrícula por la enseñanza."
+  },
+  {
+    "id": "8-10",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Cómo es el sistema educativo ruso?",
+    "vocab": [
+      {
+        "es": "la enseñanza obligatoria",
+        "ru": "обязательное образование"
+      },
+      {
+        "es": "la escuela primaria",
+        "ru": "начальная школа"
+      },
+      {
+        "es": "la escuela secundaria",
+        "ru": "средняя школа"
+      },
+      {
+        "es": "el Examen Estatal Unificado",
+        "ru": "ЕГЭ"
+      },
+      {
+        "es": "la calificación",
+        "ru": "оценка"
+      }
+    ],
+    "plan": [
+      "Presenta la escuela primaria y la secundaria.",
+      "Explica qué significa enseñanza obligatoria.",
+      "Habla de las asignaturas y las calificaciones.",
+      "Describe el papel del Examen Estatal Unificado según el texto de clase."
+    ],
+    "source": "Texto complementario de clase",
+    "idea": "En Rusia hay distintas etapas educativas, desde la escuela primaria hasta la enseñanza secundaria superior. Los alumnos estudian varias asignaturas, reciben calificaciones y pueden realizar el Examen Estatal Unificado al final de la etapa correspondiente."
+  },
+  {
+    "id": "8-11",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Cómo es el sistema educativo español?",
+    "vocab": [
+      {
+        "es": "la Educación Infantil",
+        "ru": "дошкольное образование"
+      },
+      {
+        "es": "la Educación Primaria",
+        "ru": "начальное образование"
+      },
+      {
+        "es": "la ESO",
+        "ru": "обязательное среднее образование"
+      },
+      {
+        "es": "el Bachillerato",
+        "ru": "старшая школа"
+      },
+      {
+        "es": "la asignatura optativa",
+        "ru": "предмет по выбору"
+      }
+    ],
+    "plan": [
+      "Ordena las etapas del sistema educativo.",
+      "Distingue la Primaria de la ESO.",
+      "Explica qué se puede estudiar después de la ESO.",
+      "Menciona una semejanza o diferencia con tu experiencia escolar."
+    ],
+    "source": "Unidad 1, pp. 31–32",
+    "idea": "El sistema español incluye la Educación Infantil, la Primaria, la ESO y opciones posteriores como el Bachillerato. La ESO forma parte de la educación obligatoria."
+  },
+  {
+    "id": "8-12",
+    "grade": 8,
+    "topic": 1,
+    "question": "¿Cómo usas internet, qué peligros existen y qué reglas de seguridad hay que seguir?",
+    "vocab": [
+      {
+        "es": "la red",
+        "ru": "сеть"
+      },
+      {
+        "es": "la contraseña",
+        "ru": "пароль"
+      },
+      {
+        "es": "los datos personales",
+        "ru": "личные данные"
+      },
+      {
+        "es": "el ciberacoso",
+        "ru": "кибербуллинг"
+      },
+      {
+        "es": "el desconocido",
+        "ru": "незнакомец"
+      }
+    ],
+    "plan": [
+      "Explica para qué utilizas internet.",
+      "Identifica riesgos, como mensajes de desconocidos o ciberacoso.",
+      "Describe las normas básicas de privacidad.",
+      "Explica a quién pedirías ayuda si algo te preocupara."
+    ],
+    "source": "Complementaria · uso responsable de internet",
+    "idea": "Internet permite encontrar información, comunicarse y aprender. Para utilizarlo de forma segura es importante proteger los datos personales, no compartir contraseñas y pedir ayuda a un adulto de confianza ante el ciberacoso.",
+    "optional": true
+  },
+  {
+    "id": "8-13",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Qué cambios se han producido en la vida actual y en la familia?",
+    "vocab": [
+      {
+        "es": "la incorporación de la mujer al trabajo",
+        "ru": "выход женщин на работу"
+      },
+      {
+        "es": "el reparto de tareas",
+        "ru": "распределение обязанностей"
+      },
+      {
+        "es": "el hogar",
+        "ru": "домашний очаг"
+      },
+      {
+        "es": "compartir",
+        "ru": "разделять"
+      },
+      {
+        "es": "independizarse",
+        "ru": "начать жить самостоятельно"
+      }
+    ],
+    "plan": [
+      "Compara algunas costumbres familiares de antes y de ahora.",
+      "Explica que las responsabilidades pueden repartirse.",
+      "Habla de compartir tareas y de la autonomía de los jóvenes.",
+      "Da un ejemplo de cooperación en casa."
+    ],
+    "source": "Unidad 2 · En casa",
+    "idea": "En muchas familias han cambiado las maneras de organizar el hogar y el trabajo. El reparto de tareas entre todos permite que nadie tenga que asumir toda la responsabilidad doméstica."
+  },
+  {
+    "id": "8-14",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Qué conflictos surgen en la familia y cómo se pueden solucionar?",
+    "vocab": [
+      {
+        "es": "la discusión",
+        "ru": "спор"
+      },
+      {
+        "es": "la incomprensión",
+        "ru": "непонимание"
+      },
+      {
+        "es": "ceder",
+        "ru": "уступать"
+      },
+      {
+        "es": "llegar a un acuerdo",
+        "ru": "договориться"
+      },
+      {
+        "es": "el diálogo",
+        "ru": "диалог"
+      }
+    ],
+    "plan": [
+      "Presenta un conflicto familiar habitual, como los horarios o las tareas.",
+      "Explica las causas desde ambas perspectivas.",
+      "Propón el diálogo y un acuerdo justo.",
+      "Concluye con la importancia del respeto mutuo."
+    ],
+    "source": "Complementaria · convivencia familiar",
+    "idea": "Los conflictos pueden aparecer cuando las personas no tienen las mismas opiniones o expectativas. Escuchar, hablar con respeto y buscar acuerdos puede ayudar a resolver desacuerdos cotidianos.",
+    "optional": true
+  },
+  {
+    "id": "8-15",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Qué errores cometen los padres en la educación y qué necesitan los niños?",
+    "vocab": [
+      {
+        "es": "mimar",
+        "ru": "баловать"
+      },
+      {
+        "es": "el capricho",
+        "ru": "каприз"
+      },
+      {
+        "es": "el exceso",
+        "ru": "излишество"
+      },
+      {
+        "es": "el cariño",
+        "ru": "ласка"
+      },
+      {
+        "es": "los límites",
+        "ru": "границы"
+      }
+    ],
+    "plan": [
+      "Explica qué necesitan los niños para sentirse seguros.",
+      "Contrasta el exceso de permisividad y la falta de escucha.",
+      "Da un ejemplo de una norma razonable.",
+      "Concluye con la importancia del cariño y el diálogo."
+    ],
+    "source": "Complementaria · educación familiar",
+    "idea": "Los niños necesitan cariño, apoyo y límites claros. Educar no consiste solo en prohibir o consentir todos los caprichos, sino en ayudar a aprender a tomar decisiones.",
+    "optional": true
+  },
+  {
+    "id": "8-16",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Por qué es complicado el trabajo de ser padres?",
+    "vocab": [
+      {
+        "es": "la crianza",
+        "ru": "воспитание, выращивание"
+      },
+      {
+        "es": "inexperto",
+        "ru": "неопытный"
+      },
+      {
+        "es": "ocupado",
+        "ru": "занятой"
+      },
+      {
+        "es": "confuso",
+        "ru": "растерянный"
+      },
+      {
+        "es": "la autoridad",
+        "ru": "авторитет"
+      }
+    ],
+    "plan": [
+      "Explica las responsabilidades de la crianza.",
+      "Menciona la falta de tiempo y experiencia.",
+      "Relaciona la autoridad con el respeto y la comunicación.",
+      "Explica por qué nadie nace sabiendo ser padre o madre."
+    ],
+    "source": "Unidad 2, pp. 41–42",
+    "idea": "Ser padre o madre implica tomar muchas decisiones y adaptarse a las necesidades de los hijos. A veces falta tiempo o experiencia, pero escuchar y pedir apoyo permite aprender poco a poco."
+  },
+  {
+    "id": "8-17",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Qué tipos de padres y niños existen?",
+    "vocab": [
+      {
+        "es": "los padres invisibles",
+        "ru": "«невидимые» родители"
+      },
+      {
+        "es": "el niño de la llave",
+        "ru": "ребёнок с ключом на шее"
+      },
+      {
+        "es": "la niñera",
+        "ru": "няня"
+      },
+      {
+        "es": "consentir",
+        "ru": "потакать"
+      },
+      {
+        "es": "las actividades complementarias",
+        "ru": "дополнительные занятия"
+      }
+    ],
+    "plan": [
+      "Presenta los tipos descritos en clase.",
+      "Explica qué significa el niño de la llave o los padres invisibles.",
+      "Comenta el papel de una niñera y de las actividades complementarias.",
+      "Valora la comunicación y la atención a las necesidades de cada niño."
+    ],
+    "source": "Unidad 2, pp. 41–42",
+    "idea": "El texto presenta situaciones diferentes: algunos padres disponen de poco tiempo, mientras otros organizan demasiadas actividades o consienten demasiado. Estas descripciones ayudan a reflexionar, pero no definen a todas las familias."
+  },
+  {
+    "id": "8-18",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Qué es la paga y en qué se puede gastar?",
+    "vocab": [
+      {
+        "es": "la asignación",
+        "ru": "выделяемая сумма"
+      },
+      {
+        "es": "las chucherías",
+        "ru": "сладости и мелочи"
+      },
+      {
+        "es": "la salida",
+        "ru": "выход в город"
+      },
+      {
+        "es": "la entrada",
+        "ru": "входной билет"
+      },
+      {
+        "es": "la comida rápida",
+        "ru": "фастфуд"
+      }
+    ],
+    "plan": [
+      "Define qué es la paga.",
+      "Menciona ejemplos de gastos cotidianos.",
+      "Explica cómo decidir qué comprar y qué ahorrar.",
+      "Da un ejemplo de una elección responsable."
+    ],
+    "source": "Unidad 2, pp. 48–49",
+    "idea": "La paga es una cantidad de dinero que una familia puede dar a sus hijos para pequeños gastos. Se puede utilizar para una entrada, una salida con amigos o guardarla para una compra futura."
+  },
+  {
+    "id": "8-19",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿Por qué es importante la paga y qué funciones tiene?",
+    "vocab": [
+      {
+        "es": "la herramienta pedagógica",
+        "ru": "педагогический инструмент"
+      },
+      {
+        "es": "el valor",
+        "ru": "ценность"
+      },
+      {
+        "es": "los gastos",
+        "ru": "расходы"
+      },
+      {
+        "es": "ahorrar",
+        "ru": "копить"
+      },
+      {
+        "es": "portarse bien",
+        "ru": "хорошо себя вести"
+      }
+    ],
+    "plan": [
+      "Explica por qué es una herramienta pedagógica.",
+      "Distingue entre gastos inmediatos y ahorro.",
+      "Da un ejemplo de planificación de dinero.",
+      "Explica cómo pueden ayudar unas reglas familiares claras."
+    ],
+    "source": "Unidad 2, pp. 48–49",
+    "idea": "La paga puede servir para aprender el valor del dinero y planificar gastos. Lo importante no es recibir una cantidad concreta, sino desarrollar responsabilidad y aprender a tomar decisiones."
+  },
+  {
+    "id": "8-20",
+    "grade": 8,
+    "topic": 2,
+    "question": "¿En qué se diferencian la familia rusa y la española?",
+    "vocab": [
+      {
+        "es": "autoritario",
+        "ru": "авторитарный"
+      },
+      {
+        "es": "permisivo",
+        "ru": "снисходительный"
+      },
+      {
+        "es": "la mayoría de edad",
+        "ru": "совершеннолетие"
+      },
+      {
+        "es": "los abuelos",
+        "ru": "бабушка и дедушка"
+      },
+      {
+        "es": "acomodado",
+        "ru": "обеспеченный"
+      }
+    ],
+    "plan": [
+      "Presenta los aspectos que compara el texto.",
+      "Menciona diferencias posibles en la educación y la independencia.",
+      "Habla del papel de los abuelos.",
+      "Evita los estereotipos y explica qué valores pueden compartir las familias."
+    ],
+    "source": "Unidad 2, pp. 46–47 · complementaria",
+    "idea": "Las familias de Rusia y de España son muy diversas. Se pueden comparar tradiciones, convivencia con los abuelos o momentos de independencia, pero no sería correcto afirmar que todas las familias de un país son iguales.",
+    "optional": true
+  },
+  {
+    "id": "8-21",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Cuál es la historia de la gripe?",
+    "vocab": [
+      {
+        "es": "el virus",
+        "ru": "вирус"
+      },
+      {
+        "es": "la epidemia",
+        "ru": "эпидемия"
+      },
+      {
+        "es": "causar",
+        "ru": "вызывать"
+      },
+      {
+        "es": "la muerte",
+        "ru": "смерть"
+      },
+      {
+        "es": "la gripe aviar",
+        "ru": "птичий грипп"
+      }
+    ],
+    "plan": [
+      "Define la gripe como enfermedad vírica.",
+      "Resume los episodios históricos del texto sin memorizar todas las fechas.",
+      "Menciona la gripe aviar como un tema relacionado con distintos virus gripales.",
+      "Concluye con la importancia de la prevención y la investigación."
+    ],
+    "source": "Unidad 3, pp. 60–61",
+    "idea": "La gripe es una enfermedad causada por virus gripales. A lo largo de la historia se han producido epidemias y pandemias; estudiar su evolución permite comprender la importancia de la salud pública.",
+    "referenceUrl": "https://www.who.int/news-room/questions-and-answers/item/how-can-i-avoid-getting-the-flu"
+  },
+  {
+    "id": "8-22",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Cuáles son los síntomas de la gripe y del resfriado?",
+    "vocab": [
+      {
+        "es": "la fiebre",
+        "ru": "температура"
+      },
+      {
+        "es": "los escalofríos",
+        "ru": "озноб"
+      },
+      {
+        "es": "el malestar general",
+        "ru": "общее недомогание"
+      },
+      {
+        "es": "la tos",
+        "ru": "кашель"
+      },
+      {
+        "es": "estornudar",
+        "ru": "чихать"
+      }
+    ],
+    "plan": [
+      "Presenta las dos enfermedades.",
+      "Describe algunos síntomas comunes.",
+      "Explica que no siempre se distinguen solo por los síntomas.",
+      "Concluye que una persona enferma debe consultar a un profesional cuando corresponda."
+    ],
+    "source": "Unidad 3, pp. 60–61; OMS, información sobre gripe estacional",
+    "idea": "La gripe y el resfriado son infecciones respiratorias que pueden tener síntomas parecidos. En la gripe es frecuente la aparición repentina de fiebre, tos y malestar, mientras que el resfriado suele acompañarse de estornudos y congestión nasal.",
+    "referenceUrl": "https://www.who.int/news-room/questions-and-answers/item/how-can-i-avoid-getting-the-flu"
+  },
+  {
+    "id": "8-23",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Cómo se pueden prevenir la gripe y el resfriado?",
+    "vocab": [
+      {
+        "es": "la vacuna",
+        "ru": "прививка"
+      },
+      {
+        "es": "contagiarse",
+        "ru": "заразиться"
+      },
+      {
+        "es": "los grupos de riesgo",
+        "ru": "группы риска"
+      },
+      {
+        "es": "ventilar",
+        "ru": "проветривать"
+      },
+      {
+        "es": "abrigarse",
+        "ru": "тепло одеваться"
+      }
+    ],
+    "plan": [
+      "Explica cómo se propagan las infecciones respiratorias.",
+      "Menciona la vacuna contra la gripe y las medidas de higiene.",
+      "Habla de los grupos de riesgo sin dar consejos médicos individuales.",
+      "Concluye que la prevención es una responsabilidad compartida."
+    ],
+    "source": "Unidad 3, pp. 60–61; OMS, información sobre gripe estacional",
+    "idea": "La vacunación contra la gripe ayuda a reducir el riesgo de enfermar gravemente. Ventilar los espacios, lavarse las manos y evitar el contacto cercano cuando estamos enfermos también ayudan a reducir los contagios; abrigarse aporta comodidad, pero no evita por sí solo una infección vírica.",
+    "referenceUrl": "https://www.who.int/news-room/questions-and-answers/item/how-can-i-avoid-getting-the-flu"
+  },
+  {
+    "id": "8-24",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Qué recomiendan los doctores?",
+    "vocab": [
+      {
+        "es": "guardar cama",
+        "ru": "соблюдать постельный режим"
+      },
+      {
+        "es": "bajar la fiebre",
+        "ru": "сбивать температуру"
+      },
+      {
+        "es": "aliviar",
+        "ru": "облегчать"
+      },
+      {
+        "es": "sudar",
+        "ru": "потеть"
+      },
+      {
+        "es": "el antibiótico",
+        "ru": "антибиотик"
+      }
+    ],
+    "plan": [
+      "Explica que cada caso puede ser diferente.",
+      "Nombra el descanso y el alivio de síntomas como ideas del texto.",
+      "Aclara que los medicamentos requieren orientación adecuada.",
+      "Concluye con la importancia de consultar a un adulto y a un profesional sanitario."
+    ],
+    "source": "Unidad 3, pp. 60–61 · repaso de vocabulario, no consejo médico",
+    "idea": "Las recomendaciones médicas dependen de los síntomas y del estado de cada paciente. Los profesionales pueden recomendar descanso y medidas para aliviar el malestar; no hay que automedicarse ni tomar antibióticos para una infección vírica sin indicación médica.",
+    "referenceUrl": "https://www.who.int/news-room/questions-and-answers/item/how-can-i-avoid-getting-the-flu"
+  },
+  {
+    "id": "8-25",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Qué recomiendas para fortalecer el cuerpo y evitar enfermedades?",
+    "vocab": [
+      {
+        "es": "fortalecer",
+        "ru": "укреплять"
+      },
+      {
+        "es": "resistente",
+        "ru": "устойчивый"
+      },
+      {
+        "es": "templarse",
+        "ru": "закаляться"
+      },
+      {
+        "es": "la dieta equilibrada",
+        "ru": "сбалансированное питание"
+      },
+      {
+        "es": "hacer ejercicio",
+        "ru": "делать упражнения"
+      }
+    ],
+    "plan": [
+      "Presenta los hábitos cotidianos que favorecen el bienestar.",
+      "Explica el papel del descanso y la alimentación variada.",
+      "Menciona una actividad física que disfrutes.",
+      "Concluye que es importante escuchar al cuerpo y evitar los extremos."
+    ],
+    "source": "Unidad 3, pp. 60–61 · hábitos saludables",
+    "idea": "Para cuidar la salud es importante combinar una alimentación variada, actividad física agradable, suficiente descanso y buenos hábitos de higiene. No existe un hábito que garantice evitar todas las enfermedades."
+  },
+  {
+    "id": "8-26",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Qué es la dieta mediterránea?",
+    "vocab": [
+      {
+        "es": "el aceite de oliva",
+        "ru": "оливковое масло"
+      },
+      {
+        "es": "las legumbres",
+        "ru": "бобовые"
+      },
+      {
+        "es": "las hortalizas",
+        "ru": "овощи"
+      },
+      {
+        "es": "los frutos secos",
+        "ru": "орехи и сухофрукты"
+      },
+      {
+        "es": "las hierbas aromáticas",
+        "ru": "пряные травы"
+      }
+    ],
+    "plan": [
+      "Define la dieta mediterránea como una tradición alimentaria.",
+      "Enumera alimentos característicos.",
+      "Explica el papel de las hierbas aromáticas y la variedad de platos.",
+      "Da un ejemplo de un plato mediterráneo que conozcas."
+    ],
+    "source": "Unidad 3, pp. 76–77",
+    "idea": "La dieta mediterránea es un patrón de alimentación tradicional de varios países de la región. Incluye alimentos variados como aceite de oliva, legumbres, verduras, cereales, pescado y frutos secos."
+  },
+  {
+    "id": "8-27",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Qué propiedades beneficiosas tiene la dieta mediterránea?",
+    "vocab": [
+      {
+        "es": "la fibra",
+        "ru": "клетчатка"
+      },
+      {
+        "es": "el envejecimiento",
+        "ru": "старение"
+      },
+      {
+        "es": "el estreñimiento",
+        "ru": "запор"
+      },
+      {
+        "es": "el colesterol",
+        "ru": "холестерин"
+      },
+      {
+        "es": "la arteria",
+        "ru": "артерия"
+      }
+    ],
+    "plan": [
+      "Explica qué nutrientes aportan las legumbres y las verduras.",
+      "Relaciona la fibra con la digestión.",
+      "Menciona la salud cardiovascular de forma general.",
+      "Concluye con la importancia de la variedad, sin dietas restrictivas."
+    ],
+    "source": "Unidad 3, pp. 76–77",
+    "idea": "Los alimentos vegetales de la dieta mediterránea aportan fibra y otros nutrientes. Este tipo de alimentación variada se estudia por sus posibles beneficios para el bienestar y la salud cardiovascular, sin que un alimento aislado prevenga por sí solo una enfermedad."
+  },
+  {
+    "id": "8-28",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿En qué consiste un estilo de vida sano y equilibrado?",
+    "vocab": [
+      {
+        "es": "los hábitos",
+        "ru": "привычки"
+      },
+      {
+        "es": "descansar",
+        "ru": "отдыхать"
+      },
+      {
+        "es": "el sueño",
+        "ru": "сон"
+      },
+      {
+        "es": "el tabaco",
+        "ru": "табак"
+      },
+      {
+        "es": "el estrés",
+        "ru": "стресс"
+      }
+    ],
+    "plan": [
+      "Describe hábitos de descanso y sueño.",
+      "Habla de actividades agradables y relaciones sociales.",
+      "Explica por qué conviene evitar el tabaco y buscar ayuda si hay estrés.",
+      "Resume qué significa para ti vivir de forma equilibrada."
+    ],
+    "source": "Unidad 3 · ampliación de clase",
+    "idea": "Un estilo de vida equilibrado incluye dormir lo suficiente, alimentarse de manera variada, descansar, moverse y dedicar tiempo a las relaciones sociales. Evitar el tabaco y aprender a afrontar el estrés son hábitos de cuidado de la salud."
+  },
+  {
+    "id": "8-29",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Qué son los primeros auxilios y cómo se prestan?",
+    "vocab": [
+      {
+        "es": "prestar",
+        "ru": "оказывать (помощь)"
+      },
+      {
+        "es": "la herida",
+        "ru": "рана"
+      },
+      {
+        "es": "la quemadura",
+        "ru": "ожог"
+      },
+      {
+        "es": "la insolación",
+        "ru": "солнечный удар"
+      },
+      {
+        "es": "la picadura",
+        "ru": "укус насекомого"
+      }
+    ],
+    "plan": [
+      "Define qué son los primeros auxilios.",
+      "Nombra situaciones en las que puede necesitarse ayuda.",
+      "Explica la importancia de comprobar la seguridad y avisar a un adulto.",
+      "Concluye que hay que seguir las indicaciones de profesionales y recibir formación adecuada."
+    ],
+    "source": "Unidad 3, pp. 84–87 · Cruz Roja, orientación general",
+    "idea": "Los primeros auxilios son la ayuda inicial que se presta mientras llega asistencia profesional. Ante una emergencia, es importante protegerse, avisar a un adulto y llamar a los servicios de emergencia si es necesario; la actuación concreta depende de la formación y del caso.",
+    "referenceUrl": "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps"
+  },
+  {
+    "id": "8-30",
+    "grade": 8,
+    "topic": 3,
+    "question": "¿Cómo es nuestro cuerpo y qué funciones tienen los órganos?",
+    "vocab": [
+      {
+        "es": "el cerebro",
+        "ru": "мозг"
+      },
+      {
+        "es": "el corazón",
+        "ru": "сердце"
+      },
+      {
+        "es": "los pulmones",
+        "ru": "лёгкие"
+      },
+      {
+        "es": "el hígado",
+        "ru": "печень"
+      },
+      {
+        "es": "el aparato digestivo",
+        "ru": "пищеварительная система"
+      }
+    ],
+    "plan": [
+      "Presenta el cuerpo como un conjunto de sistemas.",
+      "Describe las funciones del cerebro y del corazón.",
+      "Explica el papel de pulmones, hígado y aparato digestivo a nivel básico.",
+      "Concluye con la importancia de su funcionamiento coordinado."
+    ],
+    "source": "Unidad 3, pp. 78–80",
+    "idea": "El cuerpo humano funciona gracias a órganos y sistemas que trabajan juntos. El cerebro coordina muchas funciones, el corazón impulsa la sangre, los pulmones intervienen en la respiración y el aparato digestivo procesa los alimentos."
+  },
+  {
+    "id": "8-31",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué modalidades de deporte conoces?",
+    "vocab": [
+      {
+        "es": "el deporte de equipo",
+        "ru": "командный спорт"
+      },
+      {
+        "es": "el deporte de combate",
+        "ru": "единоборства"
+      },
+      {
+        "es": "la natación",
+        "ru": "плавание"
+      },
+      {
+        "es": "el ciclismo",
+        "ru": "велоспорт"
+      },
+      {
+        "es": "las artes marciales",
+        "ru": "боевые искусства"
+      }
+    ],
+    "plan": [
+      "Clasifica las modalidades que conoces.",
+      "Da ejemplos de deportes colectivos e individuales.",
+      "Menciona la natación, el ciclismo y las artes marciales como disciplinas.",
+      "Explica qué modalidad te interesa y por qué."
+    ],
+    "source": "Unidad 4, pp. 92–100",
+    "idea": "Los deportes se pueden clasificar por la forma de participar, el lugar o las capacidades que se utilizan. Hay deportes de equipo, individuales, acuáticos y de combate, entre muchos otros."
+  },
+  {
+    "id": "8-32",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué son las pruebas combinadas?",
+    "vocab": [
+      {
+        "es": "el pentatlón",
+        "ru": "пятиборье"
+      },
+      {
+        "es": "el triatlón",
+        "ru": "триатлон"
+      },
+      {
+        "es": "el decatlón",
+        "ru": "десятиборье"
+      },
+      {
+        "es": "la hípica",
+        "ru": "конный спорт"
+      },
+      {
+        "es": "la esgrima",
+        "ru": "фехтование"
+      }
+    ],
+    "plan": [
+      "Define las pruebas combinadas.",
+      "Explica la diferencia entre triatlón, pentatlón y decatlón.",
+      "Menciona la diversidad de disciplinas y capacidades.",
+      "Explica por qué exigen preparación equilibrada y reglas comunes."
+    ],
+    "source": "Unidad 4, pp. 96–100",
+    "idea": "Las pruebas combinadas reúnen varias disciplinas en una competición. El triatlón combina natación, ciclismo y carrera; el decatlón y el pentatlón reúnen diez y cinco pruebas, respectivamente, según la modalidad."
+  },
+  {
+    "id": "8-33",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué deportes de invierno conoces?",
+    "vocab": [
+      {
+        "es": "el esquí alpino",
+        "ru": "горные лыжи"
+      },
+      {
+        "es": "el esquí de fondo",
+        "ru": "лыжные гонки"
+      },
+      {
+        "es": "el trineo",
+        "ru": "сани"
+      },
+      {
+        "es": "el patinaje artístico",
+        "ru": "фигурное катание"
+      },
+      {
+        "es": "los saltos de trampolín",
+        "ru": "прыжки с трамплина"
+      }
+    ],
+    "plan": [
+      "Separa los deportes de nieve y de hielo.",
+      "Compara el esquí alpino y el esquí de fondo.",
+      "Menciona el trineo, el patinaje y los saltos de trampolín.",
+      "Elige una disciplina que te gustaría ver o conocer."
+    ],
+    "source": "Unidad 4, pp. 96–100",
+    "idea": "Entre los deportes de invierno hay disciplinas sobre nieve y hielo. El esquí alpino se distingue del esquí de fondo, y el patinaje artístico combina habilidades deportivas con expresión artística."
+  },
+  {
+    "id": "8-34",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué modalidades incluye el atletismo?",
+    "vocab": [
+      {
+        "es": "la carrera de vallas",
+        "ru": "барьерный бег"
+      },
+      {
+        "es": "la carrera de relevos",
+        "ru": "эстафета"
+      },
+      {
+        "es": "el salto de altura",
+        "ru": "прыжок в высоту"
+      },
+      {
+        "es": "el lanzamiento de jabalina",
+        "ru": "метание копья"
+      },
+      {
+        "es": "la marcha",
+        "ru": "спортивная ходьба"
+      }
+    ],
+    "plan": [
+      "Presenta los cuatro grupos de pruebas.",
+      "Describe las carreras de vallas y relevos.",
+      "Menciona el salto de altura y el lanzamiento de jabalina como disciplinas, sin explicar técnicas.",
+      "Explica qué modalidades te parecen más interesantes."
+    ],
+    "source": "Unidad 4, pp. 96–100",
+    "idea": "El atletismo incluye carreras, saltos, lanzamientos y marcha. En una carrera de relevos se compite en equipo, mientras que el salto de altura y la marcha tienen reglas diferentes."
+  },
+  {
+    "id": "8-35",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Cuál es la historia de los Juegos Olímpicos?",
+    "vocab": [
+      {
+        "es": "la Antigüedad",
+        "ru": "древность"
+      },
+      {
+        "es": "celebrarse",
+        "ru": "проводиться"
+      },
+      {
+        "es": "el atleta",
+        "ru": "атлет"
+      },
+      {
+        "es": "la corona de olivo",
+        "ru": "оливковый венок"
+      },
+      {
+        "es": "la tregua",
+        "ru": "перемирие"
+      }
+    ],
+    "plan": [
+      "Sitúa los Juegos de la Antigüedad en Grecia.",
+      "Explica su tradición de competición y la tregua.",
+      "Habla de la corona de olivo como símbolo antiguo.",
+      "Relaciona los Juegos antiguos con el movimiento olímpico moderno."
+    ],
+    "source": "Unidad 4, pp. 101–103",
+    "idea": "Los Juegos Olímpicos tienen sus raíces en la antigua Grecia. Los atletas competían y la corona de olivo simbolizaba el reconocimiento de los vencedores; siglos después se recuperó la tradición olímpica en una forma moderna."
+  },
+  {
+    "id": "8-36",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Cómo renació el movimiento olímpico, cuáles son sus principios y qué importancia tuvo Juan Antonio Samaranch?",
+    "vocab": [
+      {
+        "es": "renacer",
+        "ru": "возрождаться"
+      },
+      {
+        "es": "participar",
+        "ru": "участвовать"
+      },
+      {
+        "es": "el Comité Olímpico Internacional",
+        "ru": "МОК"
+      },
+      {
+        "es": "el boicot",
+        "ru": "бойкот"
+      },
+      {
+        "es": "el dopaje",
+        "ru": "допинг"
+      }
+    ],
+    "plan": [
+      "Explica el renacimiento de los Juegos modernos.",
+      "Presenta los principios de participación y respeto.",
+      "Menciona la función del COI y de Samaranch.",
+      "Reflexiona sobre el juego limpio y los problemas del boicot y el dopaje."
+    ],
+    "source": "Unidad 4, pp. 101–105",
+    "idea": "El movimiento olímpico moderno recuperó la idea de reunir a deportistas de distintos países. Juan Antonio Samaranch presidió el Comité Olímpico Internacional durante una etapa importante; el juego limpio se opone al dopaje y a la discriminación."
+  },
+  {
+    "id": "8-37",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Cuáles son los símbolos de los Juegos Olímpicos y qué significan?",
+    "vocab": [
+      {
+        "es": "los anillos",
+        "ru": "кольца"
+      },
+      {
+        "es": "el lema",
+        "ru": "девиз"
+      },
+      {
+        "es": "la bandera",
+        "ru": "флаг"
+      },
+      {
+        "es": "la llama olímpica",
+        "ru": "олимпийский огонь"
+      },
+      {
+        "es": "la mascota",
+        "ru": "талисман"
+      }
+    ],
+    "plan": [
+      "Enumera los símbolos olímpicos.",
+      "Explica el significado de los anillos.",
+      "Comenta la bandera, la llama y el lema.",
+      "Describe la función cultural de las mascotas."
+    ],
+    "source": "Unidad 4, pp. 101–103",
+    "idea": "Los cinco anillos olímpicos representan la unión de los continentes en el movimiento olímpico. La bandera, la llama, el lema y las mascotas expresan la identidad y los valores de los Juegos."
+  },
+  {
+    "id": "8-38",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué son los Juegos Paralímpicos?",
+    "vocab": [
+      {
+        "es": "la discapacidad",
+        "ru": "инвалидность, ограничения здоровья"
+      },
+      {
+        "es": "la rehabilitación",
+        "ru": "реабилитация"
+      },
+      {
+        "es": "la silla de ruedas",
+        "ru": "инвалидное кресло"
+      },
+      {
+        "es": "superar",
+        "ru": "преодолевать"
+      },
+      {
+        "es": "el medallero",
+        "ru": "медальный зачёт"
+      }
+    ],
+    "plan": [
+      "Define qué son los Juegos Paralímpicos.",
+      "Menciona disciplinas y adaptaciones del deporte.",
+      "Explica el valor de la igualdad de oportunidades.",
+      "Destaca el esfuerzo y los logros deportivos sin reducir a nadie a su discapacidad."
+    ],
+    "source": "Unidad 4, pp. 101–104",
+    "idea": "Los Juegos Paralímpicos son competiciones deportivas de alto nivel para deportistas con distintas discapacidades. Demuestran la importancia de la accesibilidad, las oportunidades y el respeto al talento deportivo."
+  },
+  {
+    "id": "8-39",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué beneficios tiene practicar deporte y cuál es tu experiencia?",
+    "vocab": [
+      {
+        "es": "la vitalidad",
+        "ru": "жизненная сила"
+      },
+      {
+        "es": "la resistencia",
+        "ru": "выносливость"
+      },
+      {
+        "es": "beneficioso",
+        "ru": "полезный"
+      },
+      {
+        "es": "el entrenamiento",
+        "ru": "тренировка"
+      },
+      {
+        "es": "inscribirse",
+        "ru": "записываться"
+      }
+    ],
+    "plan": [
+      "Explica los beneficios físicos y sociales del deporte.",
+      "Habla de una actividad que disfrutas o te interesa.",
+      "Describe qué valoras del entrenamiento, sin compararte con otros.",
+      "Concluye con el papel del disfrute y el descanso."
+    ],
+    "source": "Unidad 4, pp. 105–108",
+    "idea": "La actividad física puede ser una forma agradable de mejorar la resistencia, divertirse y compartir tiempo con otros. Cada persona puede encontrar una modalidad adaptada a sus intereses y necesidades."
+  },
+  {
+    "id": "8-40",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Por qué es importante practicar deporte desde la infancia y qué aconsejas para estar en forma?",
+    "vocab": [
+      {
+        "es": "estar en forma",
+        "ru": "быть в форме"
+      },
+      {
+        "es": "el monitor",
+        "ru": "инструктор"
+      },
+      {
+        "es": "el desarrollo",
+        "ru": "развитие"
+      },
+      {
+        "es": "motivarse",
+        "ru": "получать мотивацию"
+      },
+      {
+        "es": "la inactividad",
+        "ru": "малоподвижность"
+      }
+    ],
+    "plan": [
+      "Explica el valor del juego y el movimiento desde la infancia.",
+      "Habla del monitor y de la seguridad en las actividades.",
+      "Menciona cómo mantener la motivación sin presión.",
+      "Concluye con hábitos equilibrados y descanso."
+    ],
+    "source": "Unidad 4, pp. 105–108",
+    "idea": "En la infancia, el juego y el movimiento ayudan a desarrollar habilidades, confianza y cooperación. Lo importante es encontrar actividades agradables, adecuadas y seguras, con tiempo suficiente para descansar."
+  },
+  {
+    "id": "8-41",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué es la corrida de toros?",
+    "vocab": [
+      {
+        "es": "el torero",
+        "ru": "тореро"
+      },
+      {
+        "es": "la plaza de toros",
+        "ru": "арена для боя быков"
+      },
+      {
+        "es": "el capote",
+        "ru": "плащ тореро"
+      },
+      {
+        "es": "las banderillas",
+        "ru": "бандерильи"
+      },
+      {
+        "es": "la muleta",
+        "ru": "мулета"
+      }
+    ],
+    "plan": [
+      "Define qué se entiende por corrida de toros.",
+      "Identifica los términos taurinos del vocabulario sin explicar su uso.",
+      "Sitúa el fenómeno en el contexto de la cultura española.",
+      "Explica por qué suscita debate y respeto a posiciones diferentes."
+    ],
+    "source": "Unidad 4, pp. 114–118",
+    "idea": "La corrida de toros es una tradición taurina que se celebra en una plaza de toros y en la que intervienen toreros. Es una práctica controvertida por el bienestar animal; se puede estudiar como fenómeno cultural sin participar en ella."
+  },
+  {
+    "id": "8-42",
+    "grade": 8,
+    "topic": 4,
+    "question": "¿Qué actitud tienen los españoles hacia la corrida y qué opinas tú?",
+    "vocab": [
+      {
+        "es": "el aficionado",
+        "ru": "любитель, поклонник"
+      },
+      {
+        "es": "el espectáculo",
+        "ru": "зрелище"
+      },
+      {
+        "es": "la tortura",
+        "ru": "мучение"
+      },
+      {
+        "es": "polémico",
+        "ru": "спорный"
+      },
+      {
+        "es": "estar en contra",
+        "ru": "быть против"
+      }
+    ],
+    "plan": [
+      "Presenta las dos posturas sin generalizar.",
+      "Explica por qué se considera un espectáculo polémico.",
+      "Comenta el bienestar animal y la tradición cultural.",
+      "Expresa tu opinión y justifícala con argumentos."
+    ],
+    "source": "Unidad 4, pp. 114–118",
+    "idea": "La sociedad española tiene opiniones muy diversas sobre la corrida. Algunos aficionados la consideran una tradición cultural, mientras otros la rechazan por el sufrimiento de los animales. Es posible defender una posición con argumentos respetuosos."
+  },
+  {
     "id": "10-1",
     "grade": 10,
     "topic": 1,
